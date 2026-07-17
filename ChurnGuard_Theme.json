@@ -1,0 +1,143 @@
+{
+  "name": "ChurnGuard MA",
+  "dataColors": [
+    "#E63946",
+    "#1B3A6B",
+    "#10B981",
+    "#F59E0B",
+    "#6366F1",
+    "#0D9488",
+    "#F97316",
+    "#8B5CF6"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B3A6B",
+  "tableAccent": "#E63946",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [{ "value": "Segoe UI" }],
+        "fontSize": [{ "value": 11 }],
+        "color": [{ "solid": { "color": "#2D3748" } }]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{ "solid": { "color": "#F8FAFC" } }],
+        "border": [{ "show": true }],
+        "borderColor": [{ "solid": { "color": "#E2E8F0" } }],
+        "borderRadius": [{ "value": 8 }],
+        "calloutValue": [{
+          "fontSize": 28,
+          "fontBold": true,
+          "color": { "solid": { "color": "#1B3A6B" } },
+          "fontFamily": "Segoe UI"
+        }],
+        "label": [{
+          "fontSize": 11,
+          "color": { "solid": { "color": "#64748B" } },
+          "fontFamily": "Segoe UI"
+        }]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "dataPoint": [{
+          "defaultColor": { "solid": { "color": "#1B3A6B" } }
+        }],
+        "categoryAxis": [{
+          "titleFontSize": 10,
+          "labelFontSize": 10,
+          "fontFamily": "Segoe UI"
+        }],
+        "valueAxis": [{
+          "titleFontSize": 10,
+          "labelFontSize": 10,
+          "fontFamily": "Segoe UI"
+        }],
+        "title": [{
+          "fontSize": 12,
+          "fontBold": true,
+          "fontFamily": "Segoe UI",
+          "color": { "solid": { "color": "#1B3A6B" } }
+        }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "dataPoint": [{
+          "defaultColor": { "solid": { "color": "#1B3A6B" } }
+        }],
+        "title": [{
+          "fontSize": 12,
+          "fontBold": true,
+          "fontFamily": "Segoe UI",
+          "color": { "solid": { "color": "#1B3A6B" } }
+        }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "title": [{
+          "fontSize": 12,
+          "fontBold": true,
+          "fontFamily": "Segoe UI",
+          "color": { "solid": { "color": "#1B3A6B" } }
+        }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "header": [{
+          "fontBold": true,
+          "fontSize": 11,
+          "fontFamily": "Segoe UI",
+          "fontColor": { "solid": { "color": "#FFFFFF" } },
+          "backColor": { "solid": { "color": "#1B3A6B" } }
+        }],
+        "rows": [{
+          "fontSize": 10,
+          "fontFamily": "Segoe UI",
+          "backColor": { "solid": { "color": "#F8FAFC" } },
+          "alternateBackColor": { "solid": { "color": "#FFFFFF" } }
+        }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{
+          "fontBold": true,
+          "fontSize": 11,
+          "fontColor": { "solid": { "color": "#1B3A6B" } }
+        }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "solid": { "color": "#FFFFFF" } }]
+      }
+    }
+  },
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI",
+      "color": "#1B3A6B"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI",
+      "color": "#1B3A6B"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI",
+      "color": "#1B3A6B"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#64748B"
+    }
+  }
+}
